@@ -3,7 +3,7 @@
     {
       "id": "carsave",
       "name": "카세이브",
-      "desc": "전기차 충전 타이밍 · 차계부 · 절약 인사이트",
+      "desc": "유지비가 새는 곳을 찾아 주는 AI 차계부",
       "iconUrl": "https://modusoft.kr/more-apps/icons/carsave.png",
       "ios": {
         "enabled": true,
